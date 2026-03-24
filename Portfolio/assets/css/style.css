@@ -1,0 +1,118 @@
+
+/* Login Page */ 
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-form {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px;
+}
+
+.login-form input {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+.login-form button {
+    padding: 10px;
+    background: #22c55e;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Admin Layout */
+.admin-container {
+    min-height: 100vh;
+    background: #0f172a;
+    color: white;
+}
+
+/* Header */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #1e293b;
+}
+
+.admin-header a {
+    color: #22c55e;
+    text-decoration: none;
+}
+
+/* Content */
+.admin-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+/* Cards */
+.admin-card {
+    background: #334155;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+/* 📱 Mobile Responsive */
+@media(max-width: 768px) {
+
+    .admin-header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .admin-content {
+        grid-template-columns: 1fr; /* stack cards */
+        padding: 20px;
+    }
+
+    .admin-card {
+        width: 100%;
+    }
+}
+/* Project Form */
+.project-form {
+    max-width: 500px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.project-form input,
+.project-form textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #334155;
+    color: white;
+}
+
+.project-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #22c55e;
+    color: white;
+    cursor: pointer;
+}
